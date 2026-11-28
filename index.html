@@ -232,8 +232,7 @@ const EIXOS = [
   {n:"02", titulo:"Licenciamento, PRAD, APPs e Uso do Solo", txt:"Delimitação de APPs, recuperação de áreas degradadas, perímetros rurais (LUAR/CAR), séries multitemporais de uso do solo e biogeografia.", de:8, ate:13},
   {n:"03", titulo:"Modelagem do Terreno, Topografia, Geologia e Pedologia", txt:"MDE/MDT, cartas de declividade, curvas de nível de alta precisão, geologia estrutural e mapeamento pedológico.", de:14, ate:21},
   {n:"04", titulo:"Aerofotogrametria com Drones e Amostragem de Campo", txt:"Levantamentos com VANT (DJI Mini 3 Pro) integrados a receptores GNSS para inventários florísticos georreferenciados em campo.", de:22, ate:22},
-  {n:"05", titulo:"Cartografia Social, Cultural e Patrimônio", txt:"Mapeamento cultural participativo com o NEGO/UFMA e poligonais de proteção patrimonial estadual, federal (IPHAN) e mundial (UNESCO).", de:23, ate:28},
-  {n:"06", titulo:"Cartografia Regional do Maranhão", txt:"Série de localização dos municípios de uma pesquisa estadual: mapa geral e recortes das cinco mesorregiões (Norte, Leste, Centro, Oeste e Sul).", de:29, ate:34}
+  {n:"05", titulo:"Cartografia Social, Cultural e Patrimônio", txt:"Mapeamento cultural participativo com o NEGO/UFMA e poligonais de proteção patrimonial estadual, federal (IPHAN) e mundial (UNESCO).", de:23, ate:28}
 ];
 
 const MAPAS = [
@@ -264,13 +263,7 @@ const MAPAS = [
  {t:"Cartografia Social do Caminho do Mastro", lugar:"Comunidade tradicional de Taim · São Luís", d:"Traçado georreferenciado do cortejo ritualístico do mastro, com arruamento, residências visitadas e registros fotográficos.", data:"06/2024", ref:"Cartografia participativa", tipo:"NEGO/UFMA"},
  {t:"Tambor de Crioula na Baixada Maranhense", lugar:"Pinheiro, Viana, Matinha, Penalva e Cajari", d:"Mapeamento regional das localidades e comunidades pesquisadas na microrregião da Baixada Maranhense.", data:"06/2024", ref:"Cartografia regional", tipo:"NEGO/UFMA"},
  {t:"Tambor de Crioula no Litoral Ocidental", lugar:"Alcântara e Litoral Ocidental – MA", d:"Representação dos municípios e comunidades tradicionais acompanhadas no eixo do Litoral Ocidental maranhense.", data:"06/2024", ref:"Cartografia regional", tipo:"NEGO/UFMA"},
- {t:"Poligonais de Tombamento Estadual, Federal e UNESCO", lugar:"Centro Histórico de São Luís", d:"Delimitação comparativa das três esferas de salvaguarda patrimonial entre os estuários dos rios Anil e Bacanga.", data:"2022", ref:"Patrimônio e urbanismo", tipo:"IPHAN · UNESCO"},
- {t:"Municípios da Área de Estudo no Maranhão", lugar:"Estado do Maranhão · 16 municípios (MA01–MA18)", d:"Mapa de localização dos municípios pesquisados — de São Luís e Raposa, no litoral, a Alto Parnaíba e Balsas, no extremo sul —, com codificação MA01–MA18 e enquadramento nacional.", data:"2024", ref:"SIRGAS 2000 · Coord. geográficas", tipo:"Localização", cred:"Edição gráfica"},
- {t:"Mesorregião Norte Maranhense", lugar:"São Luís · Raposa · Pinheiro", d:"Recorte mesorregional destacando os municípios MA01, MA02 e MA03 da área de estudo, com encarte de localização no estado.", data:"2024", ref:"SIRGAS 2000 · IBGE 2022", tipo:"Série mesorregional", cred:"Edição gráfica"},
- {t:"Mesorregião Leste Maranhense", lugar:"Araioses · Brejo · Caxias · Codó · São João dos Patos", d:"Recorte mesorregional com os cinco municípios da área de estudo no leste do estado, na divisa com o Piauí.", data:"2024", ref:"SIRGAS 2000 · IBGE 2022", tipo:"Série mesorregional", cred:"Edição gráfica"},
- {t:"Mesorregião Centro Maranhense", lugar:"Bacabal · Tuntum", d:"Recorte mesorregional destacando os municípios MA16 e MA18, com encarte de localização no estado.", data:"2024", ref:"SIRGAS 2000 · IBGE 2022", tipo:"Série mesorregional", cred:"Edição gráfica"},
- {t:"Mesorregião Oeste Maranhense", lugar:"Carutapera · Turiaçu · Imperatriz", d:"Recorte mesorregional do litoral amazônico ao Tocantins, destacando os municípios MA04, MA05 e MA07.", data:"2024", ref:"SIRGAS 2000 · IBGE 2022", tipo:"Série mesorregional", cred:"Edição gráfica"},
- {t:"Mesorregião Sul Maranhense", lugar:"Carolina · Balsas · Alto Parnaíba", d:"Recorte mesorregional do sul do estado, região do MATOPIBA, destacando os municípios MA08, MA09 e MA10.", data:"2024", ref:"SIRGAS 2000 · IBGE 2022", tipo:"Série mesorregional", cred:"Edição gráfica"}
+ {t:"Poligonais de Tombamento Estadual, Federal e UNESCO", lugar:"Centro Histórico de São Luís", d:"Delimitação comparativa das três esferas de salvaguarda patrimonial entre os estuários dos rios Anil e Bacanga.", data:"2022", ref:"Patrimônio e urbanismo", tipo:"IPHAN · UNESCO"}
 ];
 
 /* ================= CONSTRUÇÃO ================= */
@@ -321,7 +314,7 @@ add("s-sobre","Sobre",`${topo(7)}
   </div>
   <div class="stats rv d2">
     <div class="stat"><b>${MAPAS.length}</b><span>pranchas autorais em projetos reais</span></div>
-    <div class="stat"><b>${EIXOS.length}</b><span>eixos: ambiental, terreno, drones, patrimônio e regional</span></div>
+    <div class="stat"><b>${EIXOS.length}</b><span>eixos: ambiental, terreno, drones e patrimônio</span></div>
     <div class="stat"><b>${EXPERIENCIAS.length}</b><span>empresas, instituições e projetos desde 2020</span></div>
     <div class="stat"><b>1</b><span>plugin QGIS autoral publicado (FBDS Search)</span></div>
   </div>
